@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-labelledby="title desc">
+  <title id="title">Create. Explore. Play.</title>
+  <desc id="desc">青い空、白い街並み、屋根の上に座る小さな猫。</desc>
+  <rect x="1" y="1" width="998" height="158" rx="16" fill="#edf6fc" stroke="#d2e6f3" stroke-width="2"/>
+  <path d="M55 122H612" stroke="#a2cce6" stroke-width="3" stroke-linecap="round"/>
+  <text x="52" y="96" fill="#225b83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="650" letter-spacing="-1.5">Create. Explore. Play.</text>
+  <g fill="#fff">
+    <path d="M726 54a13 13 0 0 1 24-7 11 11 0 0 1 19 7h7a7 7 0 0 1 0 14h-53a7 7 0 0 1 0-14Z"/>
+    <path d="M873 26a10 10 0 0 1 19-5 9 9 0 0 1 16 5h6a6 6 0 0 1 0 12h-44a6 6 0 0 1 0-12Z"/>
+    <path d="M703 159V115h48v44ZM751 159V96h72v63ZM823 159v-46h39v46ZM862 159V82h69v77ZM931 159v-30h38v30Z"/>
+  </g>
+  <g fill="none" stroke="#b8d6e9" stroke-width="2">
+    <path d="M703 115h48M751 96h72M823 113h39M862 82h69M931 129h38"/>
+    <path d="M775 159v-29a12 12 0 0 1 24 0v29M884 159v-32a12 12 0 0 1 24 0v32"/>
+  </g>
+  <g fill="#34789f">
+    <path d="M788 94c-6-3-10-10-10-19V61l8 6a17 17 0 0 1 13 0l8-6v14c0 9-3 15-9 19Z"/>
+    <path d="M789 92c-10-1-18-10-18-18 0-5 2-9 6-11" fill="none" stroke="#34789f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
