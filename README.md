@@ -1,6 +1,8 @@
 # sysCat64
 
-![Create. Explore. Play. — 青空と白い街並み、小さな猫のモチーフ](assets/profile-banner.svg)
+![青空と海、白い街並みの小道を猫が歩く風景](assets/profile-header.png)
+
+**Create. Explore. Play.**
 
 AIと一緒に、使ってみたい道具や、眺めて楽しいものを作っています。<br>
 開発ツールの連携、デスクトップアプリ、データ可視化、日本語UIに関心があります。

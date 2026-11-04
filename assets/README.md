@@ -1,6 +1,7 @@
 # README assets
 
-- `profile-banner.svg`: original vector banner for this profile.
+- `profile-header.png`: byte-for-byte copy of the X header image supplied by the repository owner. Original filename: `猫が歩くサントリーニの朝霞.png`. Shown in full, without cropping or text overlays.
+- `profile-banner.svg`: original vector banner, retained as a decorative asset.
 - `bangermeter-ja-original.png`: byte-for-byte copy of the screenshot supplied by the repository owner, dated 2026-11-03. Original filename: `スクリーンショット 2026-11-03 19.04.52.png`.
 - `bangermeter-ja-panel.svg`: embeds the same PNG bytes and uses `viewBox="2394 420 772 1274"` to show the content-score panel. No screenshot text, figures, or pixels have been reconstructed. The image documents the localization work at that time.
 
